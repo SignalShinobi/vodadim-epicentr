@@ -15,6 +15,7 @@ jobs:
       - run: |
           git config user.name feed-bot
           git config user.email feed-bot@users.noreply.github.com
-          git add epicentr.xml
+          cp epicentr.xml feed-epicentr.xml
+          git add epicentr.xml feed-epicentr.xml
           git diff --cached --quiet || git commit -m "Оновлено ціни й залишки"
           git push
