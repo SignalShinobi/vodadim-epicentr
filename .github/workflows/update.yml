@@ -1,0 +1,20 @@
+name: Оновити фід Епіцентру
+on:
+  schedule:
+    - cron: '0 15 * * *'
+    - cron: '30 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: |
+          git config user.name feed-bot
+          git config user.email feed-bot@users.noreply.github.com
+          git add epicentr.xml
+          git diff --cached --quiet || git commit -m "Оновлено ціни й залишки"
+          git push
