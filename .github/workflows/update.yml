@@ -6,9 +6,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: feed
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - run: python3 build.py
@@ -19,3 +26,10 @@ jobs:
           git add epicentr.xml feed-epicentr.xml
           git diff --cached --quiet || git commit -m "Оновлено ціни й залишки"
           git push
+      # Публікація на https://feed.vodadim.com.ua/feed-epicentr.xml
+      - run: mkdir site && cp feed-epicentr.xml site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v4
