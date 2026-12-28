@@ -3029,7 +3029,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="wdlnhtlh">срібний</param>
       <weight>998</weight>
       <height>50</height>
       <width>220</width>
@@ -3058,7 +3058,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="wdlnhtlh">срібний</param>
       <weight>1174</weight>
       <height>70</height>
       <width>290</width>
@@ -3305,7 +3305,6 @@
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>4800</weight>
       <height>600</height>
       <width>130</width>
@@ -3341,7 +3340,6 @@
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>5500</weight>
       <height>600</height>
       <width>130</width>
@@ -3376,7 +3374,6 @@
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>10400</weight>
       <height>600</height>
       <width>130</width>
@@ -4431,7 +4428,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="wdlnhtlh">срібний</param>
       <weight>1344</weight>
       <height>70</height>
       <width>330</width>
@@ -4460,7 +4457,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="wdlnhtlh">срібний</param>
       <weight>1597</weight>
       <height>70</height>
       <width>330</width>
@@ -4485,7 +4482,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="66c6af0f329a31ddaea4064398d0216a">пластик</param>
-      <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
+      <param name="Колір виробника" paramcode="78" valuecode="bbj9eh74">хромований</param>
       <weight>1669</weight>
       <height>80</height>
       <width>340</width>
@@ -4511,7 +4508,7 @@
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="66c6af0f329a31ddaea4064398d0216a">пластик</param>
-      <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
+      <param name="Колір виробника" paramcode="78" valuecode="bbj9eh74">хромований</param>
       <weight>1982</weight>
       <height>80</height>
       <width>340</width>
@@ -6525,7 +6522,7 @@ OPTIMA 3.5SDm2 / 22 1,1 кВт 123м оснащений асинхронним �
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="66c6af0f329a31ddaea4064398d0216a">пластик</param>
       <param name="Тип" paramcode="3328" valuecode="68c5a5addfd70f71ff112197b411f432">ручний душ</param>
-      <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
+      <param name="Колір виробника" paramcode="78" valuecode="bbj9eh74">хромований</param>
       <weight>380</weight>
       <height>50</height>
       <width>220</width>
@@ -6549,7 +6546,7 @@ OPTIMA 3.5SDm2 / 22 1,1 кВт 123м оснащений асинхронним �
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="wdlnhtlh">срібний</param>
       <weight>2318</weight>
       <height>100</height>
       <width>430</width>
@@ -7417,9 +7414,9 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <width>160</width>
       <length>850</length>
     </offer>
-    <offer id="17622" available="true">
+    <offer id="17622" available="false">
       <price>9231</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="1663">Занурювальні насоси</category>
       <attribute_set code="1663">Занурювальні насоси</attribute_set>
       <picture>https://vodadim.com.ua/content/images/39/70471243135720_+f9db7d5e75.jpg</picture>
@@ -8141,7 +8138,7 @@ OPTIMA 3SDm1.8 / 27 0.75 кВт 115м оснащений асинхронним 
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="66c6af0f329a31ddaea4064398d0216a">пластик</param>
-      <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
+      <param name="Колір виробника" paramcode="78" valuecode="bbj9eh74">хромований</param>
       <weight>1000</weight>
       <height>60</height>
       <width>270</width>
@@ -8162,15 +8159,15 @@ OPTIMA 3SDm1.8 / 27 0.75 кВт 115м оснащений асинхронним 
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="66c6af0f329a31ddaea4064398d0216a">пластик</param>
       <param name="Тип" paramcode="3328" valuecode="68c5a5addfd70f71ff112197b411f432">ручний душ</param>
-      <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
+      <param name="Колір виробника" paramcode="78" valuecode="bbj9eh74">хромований</param>
       <weight>300</weight>
       <height>40</height>
       <width>170</width>
       <length>180</length>
     </offer>
-    <offer id="20833" available="true">
+    <offer id="20833" available="false">
       <price>1149</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="6920">Лійки для душу</category>
       <attribute_set code="6920">Лійки для душу</attribute_set>
       <picture>https://vodadim.com.ua/content/images/32/59152328846294_+08c581bffd.jpg</picture>
@@ -8380,7 +8377,7 @@ OPTIMA 3SDm1.8 / 27 0.75 кВт 115м оснащений асинхронним 
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Колір виробника" paramcode="78" valuecode="4e72bf225f9d6b585d093e4004f62b5c">чорний матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <weight>1000</weight>
       <height>60</height>
       <width>270</width>
@@ -8423,7 +8420,7 @@ OPTIMA 3SDm1.8 / 27 0.75 кВт 115м оснащений асинхронним 
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Тип" paramcode="3328" valuecode="7faf67cd93fe911f49e3327289cc13b7">гусак для змішувача</param>
-      <param name="Колір виробника" paramcode="78" valuecode="4e72bf225f9d6b585d093e4004f62b5c">чорний матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <weight>900</weight>
       <height>70</height>
       <width>100</width>
@@ -10849,7 +10846,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>15900</weight>
@@ -10860,8 +10857,8 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
     <offer id="22796" available="true">
       <price>7516</price>
       <availability>in_stock</availability>
-      <category code="1671">Системи очищення води</category>
-      <attribute_set code="1671">Системи очищення води</attribute_set>
+      <category code="1673">Фільтри для питної води</category>
+      <attribute_set code="1673">Фільтри для питної води</attribute_set>
       <picture>https://vodadim.com.ua/content/images/35/92473486220785_+f66b9bcc12.jpg</picture>
       <picture>https://vodadim.com.ua/content/images/35/23585613983691_+bc164eba84.jpg</picture>
       <picture>https://vodadim.com.ua/content/images/35/19564887392419_+0acd3d9593.jpg</picture>
@@ -10876,6 +10873,11 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+      <param name="Оснащення" paramcode="12456" valuecode="28910e5bcc3ea54f4c0a8a4366a9d3ce">з накопичувальним баком</param>
+      <param name="Оснащення" paramcode="12456" valuecode="d96ef905fa5117f9beb48bb9e4750585">з мінералізатором</param>
+      <param name="Ступені очищення" paramcode="2815" valuecode="74c07c43e75e519f44fb25e27ab8cfa8">6-ступінчасте</param>
+      <param name="Тип установки" paramcode="3184" valuecode="cfd21a0ea56f882de75ea5114d6af6f5">під мийку</param>
+      <param name="Тип фільтра для води" paramcode="2827" valuecode="5bd3e9fa6c96334dbe830a6d78e84331">зворотний осмос</param>
       <weight>11800</weight>
       <height>470</height>
       <width>440</width>
@@ -10884,8 +10886,8 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
     <offer id="22838" available="true">
       <price>9286</price>
       <availability>in_stock</availability>
-      <category code="1671">Системи очищення води</category>
-      <attribute_set code="1671">Системи очищення води</attribute_set>
+      <category code="1673">Фільтри для питної води</category>
+      <attribute_set code="1673">Фільтри для питної води</attribute_set>
       <picture>https://vodadim.com.ua/content/images/37/79508101301587_+f76a99deaa.jpg</picture>
       <picture>https://vodadim.com.ua/content/images/37/70213875359098_+9d2e6a8c41.jpg</picture>
       <picture>https://vodadim.com.ua/content/images/37/93562324792977_+df7cc65637.jpg</picture>
@@ -10900,6 +10902,12 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+      <param name="Оснащення" paramcode="12456" valuecode="28910e5bcc3ea54f4c0a8a4366a9d3ce">з накопичувальним баком</param>
+      <param name="Оснащення" paramcode="12456" valuecode="d96ef905fa5117f9beb48bb9e4750585">з мінералізатором</param>
+      <param name="Оснащення" paramcode="12456" valuecode="995e023209b72f4ad38f83ea1eb43577">з насосом</param>
+      <param name="Ступені очищення" paramcode="2815" valuecode="74c07c43e75e519f44fb25e27ab8cfa8">6-ступінчасте</param>
+      <param name="Тип установки" paramcode="3184" valuecode="cfd21a0ea56f882de75ea5114d6af6f5">під мийку</param>
+      <param name="Тип фільтра для води" paramcode="2827" valuecode="5bd3e9fa6c96334dbe830a6d78e84331">зворотний осмос</param>
       <weight>11800</weight>
       <height>470</height>
       <width>440</width>
@@ -11715,7 +11723,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Тип" paramcode="3328" valuecode="7faf67cd93fe911f49e3327289cc13b7">гусак для змішувача</param>
-      <param name="Колір виробника" paramcode="78" valuecode="4e72bf225f9d6b585d093e4004f62b5c">чорний матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <weight>600</weight>
       <height>60</height>
       <width>90</width>
@@ -11764,7 +11772,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Споживана потужність" paramcode="244">700</param>
       <param name="Категорія товару" paramcode="2529" valuecode="7fae20fc1ae9c6fa91374a20a46c9a48">насос для підвищення тиску</param>
       <param name="Діаметр підключення" paramcode="3218" valuecode="cab6acea6efd1dacd7a44fba08fa6bc7">1/2</param>
-      <param name="Матеріал корпусу" paramcode="2781" valuecode="aca05eff9f230af807fd650fbd938302">пластик</param>
       <weight>2600</weight>
       <height>180</height>
       <width>160</width>
@@ -11811,7 +11818,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Споживана потужність" paramcode="244">850</param>
       <param name="Категорія товару" paramcode="2529" valuecode="7fae20fc1ae9c6fa91374a20a46c9a48">насос для підвищення тиску</param>
       <param name="Діаметр підключення" paramcode="3218" valuecode="cd11d86752ca0d95921482d578ae3291">3/4</param>
-      <param name="Матеріал корпусу" paramcode="2781" valuecode="aca05eff9f230af807fd650fbd938302">пластик</param>
       <weight>3300</weight>
       <height>200</height>
       <width>170</width>
@@ -11858,7 +11864,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Споживана потужність" paramcode="244">120</param>
       <param name="Категорія товару" paramcode="2529" valuecode="7fae20fc1ae9c6fa91374a20a46c9a48">насос для підвищення тиску</param>
       <param name="Діаметр підключення" paramcode="3218" valuecode="cd11d86752ca0d95921482d578ae3291">3/4</param>
-      <param name="Матеріал корпусу" paramcode="2781" valuecode="aca05eff9f230af807fd650fbd938302">пластик</param>
       <weight>3300</weight>
       <height>200</height>
       <width>170</width>
@@ -12070,7 +12075,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Діаметр лійки" paramcode="3217">250</param>
       <param name="Форма верхнього душу" paramcode="12924" valuecode="0ee93158f2c8c30d5ab03fb5c765d32b">квадратна</param>
@@ -13478,7 +13483,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Діаметр лійки" paramcode="3217">230</param>
       <param name="Форма верхнього душу" paramcode="12924" valuecode="0ee93158f2c8c30d5ab03fb5c765d32b">квадратна</param>
@@ -14925,7 +14930,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="pm1445843833n0j5">графіт</param>
+      <param name="Колір виробника" paramcode="78" valuecode="685">темно-сірий</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
       <weight>1000</weight>
       <height>60</height>
@@ -15193,7 +15198,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Діаметр лійки" paramcode="3217">230</param>
       <param name="Форма верхнього душу" paramcode="12924" valuecode="0ee93158f2c8c30d5ab03fb5c765d32b">квадратна</param>
@@ -15392,7 +15397,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5910</weight>
@@ -15419,7 +15424,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>5535</weight>
@@ -15550,7 +15555,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="81c6276dbfb6d47408d48bf4d60ceb39">білий глянець</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
       <weight>1000</weight>
       <height>60</height>
@@ -15575,7 +15580,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="687">білий матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
       <weight>1000</weight>
       <height>60</height>
@@ -15602,7 +15607,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
       <param name="Тип" paramcode="3328" valuecode="68c5a5addfd70f71ff112197b411f432">ручний душ</param>
-      <param name="Колір виробника" paramcode="78" valuecode="81c6276dbfb6d47408d48bf4d60ceb39">білий глянець</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <weight>300</weight>
       <height>40</height>
       <width>170</width>
@@ -15677,7 +15682,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="687">білий матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
       <param name="Тип" paramcode="3328" valuecode="68c5a5addfd70f71ff112197b411f432">ручний душ</param>
       <weight>300</weight>
@@ -16210,7 +16215,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>5400</weight>
       <height>600</height>
       <width>130</width>
@@ -16245,7 +16249,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>6800</weight>
       <height>600</height>
       <width>130</width>
@@ -16342,7 +16345,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5000</weight>
@@ -16408,7 +16411,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>5000</weight>
@@ -16571,7 +16574,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>4800</weight>
@@ -16666,7 +16669,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>4200</weight>
@@ -16928,7 +16931,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>4000</weight>
@@ -17235,7 +17238,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>6250</weight>
@@ -18049,7 +18052,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>6250</weight>
@@ -18078,7 +18081,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>6250</weight>
@@ -18698,7 +18701,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>5871</weight>
       <height>460</height>
       <width>130</width>
@@ -18723,7 +18725,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>6710</weight>
       <height>590</height>
       <width>130</width>
@@ -18754,7 +18755,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>7897</weight>
       <height>740</height>
       <width>130</width>
@@ -18785,7 +18785,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>8492</weight>
       <height>820</height>
       <width>130</width>
@@ -18816,7 +18815,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>12116</weight>
       <height>1150</height>
       <width>130</width>
@@ -18843,7 +18841,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>6526</weight>
       <height>460</height>
       <width>150</width>
@@ -18867,7 +18864,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>7495</weight>
       <height>590</height>
       <width>150</width>
@@ -18894,7 +18890,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>8935</weight>
       <height>740</height>
       <width>150</width>
@@ -18923,7 +18918,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>9851</weight>
       <height>820</height>
       <width>150</width>
@@ -18952,7 +18946,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>11311</weight>
       <height>990</height>
       <width>150</width>
@@ -18981,7 +18974,6 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="ukr">Україна</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Тип товару" paramcode="2526" valuecode="0359035dab3a0ad1c5d277d41e371c4d">шафа колекторна</param>
       <weight>13155</weight>
       <height>1150</height>
       <width>150</width>
@@ -19041,7 +19033,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>6250</weight>
@@ -19071,7 +19063,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5910</weight>
@@ -19311,7 +19303,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <param name="Діаметр лійки" paramcode="3217">295</param>
@@ -19348,7 +19340,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>4580</weight>
@@ -19383,7 +19375,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>4580</weight>
@@ -19418,7 +19410,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>4580</weight>
@@ -19447,7 +19439,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5000</weight>
@@ -20197,7 +20189,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>4390</weight>
@@ -20401,7 +20393,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="02e4570b6fbc193214410e6a4e763d66">душова система із термостатичним змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>5000</weight>
@@ -20433,7 +20425,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="02e4570b6fbc193214410e6a4e763d66">душова система із термостатичним змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5000</weight>
@@ -20465,7 +20457,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="752ff11a5db615208a5b5cabdbb907f7">для душу</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="02e4570b6fbc193214410e6a4e763d66">душова система із термостатичним змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="b2f1786528144e749c89914bf21aa6b0">без виливу</param>
       <weight>5000</weight>
@@ -20497,7 +20489,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="02e4570b6fbc193214410e6a4e763d66">душова система із термостатичним змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5000</weight>
@@ -20529,7 +20521,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <param name="Колір виробника" paramcode="78" valuecode="wkhge6zzaiddpvnb">хром</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="8352ae5d39a54374b84d40710434273a">латунь</param>
-      <param name="Тип монтажу" paramcode="581" valuecode="76ee59df5d63721593f56a55f08ef74e">настінний</param>
+      <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
       <param name="Тип" paramcode="3328" valuecode="fccd19ae2ac9355c4bc1657f978ea1b3">душова система зі змішувачем</param>
       <param name="Вилив" paramcode="4917" valuecode="438ece5abd19458d4a324b3dec63f241">з виливом</param>
       <weight>5000</weight>
