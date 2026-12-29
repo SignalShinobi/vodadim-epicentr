@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-28 22:09">
+<yml_catalog date="2026-12-29 17:38">
   <offers>
     <offer id="1682" available="true">
       <price>1371</price>
@@ -123,6 +123,14 @@
     </offer>
     <offer id="8572" available="true">
       <price>1306</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="8756" available="true">
+      <price>1880</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="8757" available="true">
+      <price>1880</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="8759" available="true">
@@ -277,9 +285,9 @@
       <price>1118</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="12186" available="false">
+    <offer id="12186" available="true">
       <price>1197</price>
-      <availability>out_of_stock</availability>
+      <availability>in_stock</availability>
     </offer>
     <offer id="12230" available="true">
       <price>2396</price>
@@ -289,9 +297,9 @@
       <price>2908</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="12239" available="true">
+    <offer id="12239" available="false">
       <price>3226</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="12414" available="true">
       <price>1143</price>
@@ -393,6 +401,10 @@
       <price>4476</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="13702" available="true">
+      <price>2018</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="13920" available="true">
       <price>1321</price>
       <availability>in_stock</availability>
@@ -417,9 +429,9 @@
       <price>3080</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="14450" available="true">
+    <offer id="14450" available="false">
       <price>1151</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="14490" available="true">
       <price>1078</price>
@@ -521,6 +533,10 @@
       <price>1656</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="14957" available="true">
+      <price>1312</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="14958" available="true">
       <price>2432</price>
       <availability>in_stock</availability>
@@ -555,6 +571,10 @@
     </offer>
     <offer id="15429" available="true">
       <price>1893</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="15433" available="true">
+      <price>1363</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="15725" available="true">
@@ -821,9 +841,13 @@
       <price>3319</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="19194" available="true">
-      <price>1617</price>
+    <offer id="19192" available="true">
+      <price>3474</price>
       <availability>in_stock</availability>
+    </offer>
+    <offer id="19194" available="false">
+      <price>1617</price>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="19197" available="true">
       <price>1415</price>
@@ -899,6 +923,14 @@
     </offer>
     <offer id="20065" available="true">
       <price>1715</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="20075" available="true">
+      <price>1270</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="20076" available="true">
+      <price>1402</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="20087" available="true">
@@ -1125,9 +1157,9 @@
       <price>1579</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="21187" available="true">
+    <offer id="21187" available="false">
       <price>6647</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="21188" available="true">
       <price>5922</price>
@@ -1509,9 +1541,9 @@
       <price>1078</price>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="22990" available="true">
+    <offer id="22990" available="false">
       <price>4484</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="22991" available="true">
       <price>1949</price>
@@ -1621,6 +1653,10 @@
       <price>1424</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="24620" available="true">
+      <price>1478</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="24664" available="true">
       <price>3818</price>
       <availability>in_stock</availability>
@@ -1633,8 +1669,24 @@
       <price>3628</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="24667" available="true">
+      <price>4675</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="24668" available="true">
+      <price>4675</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="24669" available="true">
+      <price>4513</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="24671" available="true">
       <price>3403</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="24673" available="true">
+      <price>4076</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="24675" available="true">
@@ -1681,9 +1733,9 @@
       <price>2160</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="25206" available="true">
+    <offer id="25206" available="false">
       <price>1232</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="25207" available="true">
       <price>1426</price>
@@ -1783,6 +1835,10 @@
     </offer>
     <offer id="26516" available="true">
       <price>3937</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="26521" available="true">
+      <price>4109</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="26585" available="true">
@@ -2021,9 +2077,9 @@
       <price>2831</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="28505" available="true">
+    <offer id="28505" available="false">
       <price>4545</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="28521" available="true">
       <price>2000</price>
@@ -2168,6 +2224,10 @@
     <offer id="29287" available="false">
       <price>2086</price>
       <availability>out_of_stock</availability>
+    </offer>
+    <offer id="29288" available="true">
+      <price>4675</price>
+      <availability>in_stock</availability>
     </offer>
     <offer id="29335" available="true">
       <price>2507</price>
@@ -2825,6 +2885,10 @@
       <price>4564</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="9648" available="true">
+      <price>3376</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="9796" available="false">
       <price>4473</price>
       <availability>out_of_stock</availability>
@@ -2861,6 +2925,10 @@
       <price>2973</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="10098" available="true">
+      <price>3565</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="10569" available="true">
       <price>1835</price>
       <availability>in_stock</availability>
@@ -2873,9 +2941,13 @@
       <price>1556</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="10724" available="true">
-      <price>4302</price>
+    <offer id="10723" available="true">
+      <price>6345</price>
       <availability>in_stock</availability>
+    </offer>
+    <offer id="10724" available="false">
+      <price>4302</price>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="10751" available="true">
       <price>4710</price>
@@ -2899,6 +2971,10 @@
     </offer>
     <offer id="11513" available="true">
       <price>7174</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="11516" available="true">
+      <price>10899</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="11556" available="true">
@@ -3011,6 +3087,10 @@
     </offer>
     <offer id="13334" available="true">
       <price>2808</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="13432" available="true">
+      <price>6876</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="13462" available="true">
@@ -3157,12 +3237,20 @@
       <price>11831</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="14216" available="true">
+      <price>3709</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="14280" available="true">
       <price>1807</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="14281" available="true">
       <price>1925</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="14795" available="true">
+      <price>3891</price>
       <availability>in_stock</availability>
     </offer>
     <offer id="15473" available="true">
@@ -3465,6 +3553,10 @@
       <price>13492</price>
       <availability>in_stock</availability>
     </offer>
+    <offer id="22795" available="true">
+      <price>6833</price>
+      <availability>in_stock</availability>
+    </offer>
     <offer id="22796" available="true">
       <price>7516</price>
       <availability>in_stock</availability>
@@ -3512,6 +3604,14 @@
     <offer id="23375" available="false">
       <price>8636</price>
       <availability>out_of_stock</availability>
+    </offer>
+    <offer id="23527" available="true">
+      <price>5203</price>
+      <availability>in_stock</availability>
+    </offer>
+    <offer id="23528" available="true">
+      <price>6259</price>
+      <availability>in_stock</availability>
     </offer>
     <offer id="24157" available="false">
       <price>8149</price>
@@ -3573,9 +3673,9 @@
       <price>5371</price>
       <availability>in_stock</availability>
     </offer>
-    <offer id="27884" available="true">
+    <offer id="27884" available="false">
       <price>9356</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="29020" available="true">
       <price>1370</price>
