@@ -11034,9 +11034,9 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <width>230</width>
       <length>410</length>
     </offer>
-    <offer id="22972" available="true">
+    <offer id="22972" available="false">
       <price>1078</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="1676">Картриджі для фільтрів води</category>
       <attribute_set code="1676">Картриджі для фільтрів води</attribute_set>
       <picture>https://vodadim.com.ua/content/images/10/91963172933726_+73b8be0abe.jpg</picture>
@@ -15633,7 +15633,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="81c6276dbfb6d47408d48bf4d60ceb39">білий глянець</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <weight>900</weight>
       <height>70</height>
       <width>100</width>
@@ -15658,7 +15658,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="687">білий матовий</param>
+      <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
       <weight>900</weight>
       <height>70</height>
       <width>100</width>
@@ -16571,7 +16571,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="btflf7tizex21qex">сатин</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
       <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
@@ -16928,7 +16928,7 @@ OPTIMA PM 3SDm2.5 / 15 0.55 кВт 65м оснащений асинхронни�
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Одиниця виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-      <param name="Колір виробника" paramcode="78" valuecode="660">нержавіюча сталь</param>
+      <param name="Колір виробника" paramcode="78" valuecode="btflf7tizex21qex">сатин</param>
       <param name="Призначення" paramcode="3324" valuecode="1b3fe8beb30bc3b5921b8f5a0e20414e">для ванни</param>
       <param name="Матеріал виробу" paramcode="3253" valuecode="df1a9c4d9fa51848ef5e3620849577c4">нержавіюча сталь</param>
       <param name="Тип монтажу" paramcode="581" valuecode="a70c11281c55b4159866944bb7ab1c06">зовнішній</param>
